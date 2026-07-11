@@ -1,0 +1,25 @@
+@use "../../styles/mixin.scss" as *;
+.netflix-icon{
+    width:14%;
+    @include mobile{
+        width:33%;
+    }
+}
+.sign-in{
+    background-color: var(--button-background);
+    color:var(--primary-text);
+    border-style: none;
+    border-radius:5px;
+    padding: 2px 10px;
+    font-weight: bold;
+
+}
+.navbar-netflix{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar-sub{
+  display: flex;
+  gap:9px;
+}
+

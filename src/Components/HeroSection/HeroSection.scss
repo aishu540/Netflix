@@ -1,0 +1,68 @@
+@use "../../styles/mixin.scss" as *;
+.hero-section-container{
+display: flex;
+ align-items: center;
+ justify-content: center;
+.hero-section{
+    margin-top: 15%;
+    
+    width:54%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:22px;
+     @include laptop{
+        width:90%;
+      
+       }
+       @include  tablet{
+      
+        width:63%;
+       }
+       
+       @include  mobile{
+        width:100%;
+       }
+    h1{
+       font-size: 54px;
+       
+    //    width:54%;
+       @include laptop{
+        width:90%;
+        font-size: 50px;
+       }
+       @include  tablet{
+        font-size: 32px;
+        width:63%;
+       }
+       
+       @include  mobile{
+        width:100%;
+       }
+    }
+ #price{
+    font-weight: 700;
+    @include tablet{
+        font-weight: 500;
+    }
+ }
+    
+}
+.sub-content{
+    font-size:18px;
+    @include tablet{
+        font-size: 16px;
+    }
+}
+.form-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:14px;
+    @include mobile{
+        flex-direction: column;
+    }
+}
+
+}

@@ -1,0 +1,20 @@
+<svg width="1920" height="80" viewBox="0 0 1920 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGradient" x1="0" y1="0" x2="1920" y2="0">
+      <stop offset="0%" stop-color="#7a0f4d"></stop>
+      <stop offset="50%" stop-color="#ff1f70"></stop>
+      <stop offset="100%" stop-color="#7a0f4d"></stop>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#0a33ff" stop-opacity="0.9"></stop>
+      <stop offset="100%" stop-color="transparent"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Blue glow -->
+  <ellipse cx="960" cy="35" rx="700" ry="35" fill="url(#glow)" opacity="0.8"></ellipse>
+
+  <!-- Curve -->
+  <path d="M 0 55 C 500 5, 1420 5, 1920 55" stroke="url(#lineGradient)" stroke-width="3" fill="none"></path>
+</svg>

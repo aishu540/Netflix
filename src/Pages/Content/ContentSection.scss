@@ -1,0 +1,80 @@
+@use "../../styles/mixin.scss" as *;
+.movie{
+
+    width:100%;
+    position: relative;
+       .movie-wrapper{
+        position: relative;
+        .movie-container{
+           
+            display: flex;
+            gap:53px;
+            margin-top:5%;
+            
+            overflow-x: auto;
+            scroll-behavior: smooth;
+       
+        &::-webkit-scrollbar{
+            display: none;
+        }
+
+        @include tablet{
+            gap:26px;
+        } 
+        @include laptop{
+            gap:35px;
+        }
+             .arrow{
+        position: absolute;
+        top:50%;
+        transform: translateY(-50%);
+        background-color: rgba(0,0,0,0.6);
+        color:white;
+        border:none;
+        width:40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 14px;
+        
+        cursor:pointer;
+        &:hover{
+            background-color: rgba(0,0,0,0.8);
+        }
+
+       
+      
+    }
+    
+     .prev{
+       left:0;
+         
+        
+     }
+     .next{
+        right: 0;
+         
+     }
+   
+}
+     }
+
+ .curve{
+ position: absolute;
+ background-position: center;
+ width:100%;
+}
+
+ }
+
+
+
+
+.sub-title{
+    font-size: 26px;
+    color:white;
+    @include mobile{
+        font-size: 20px;
+    }
+     
+}
+  

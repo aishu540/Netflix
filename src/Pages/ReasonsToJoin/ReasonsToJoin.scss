@@ -1,0 +1,18 @@
+@use "../../styles/mixin.scss" as *;
+.reasons-container{
+  
+  
+    .reason-cards{
+    display: flex;
+    margin-top: 3%;
+    
+    gap:14px;
+    @include laptop{
+        flex-wrap: wrap;
+    }
+    @include tablet{
+        flex-direction: column;
+    }
+}
+  
+}

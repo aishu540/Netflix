@@ -1,0 +1,53 @@
+@use "../../styles/mixin.scss" as *;
+.footer-container{
+    position:relative;
+    
+ 
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+    color:var(--secondary-text);
+
+
+    .footer-section{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+         
+        column-gap: 20px;
+        row-gap: 12px;
+        @include laptop{
+            grid-template-columns: repeat(3,1fr);
+        }
+        @include tablet{
+            grid-template-columns: repeat(2,1fr);
+        }
+        @include mobile{
+            grid-template-columns: repeat(1,1fr);
+        }
+    }
+    a{
+          color:var(--secondary-text);
+    }
+    
+    
+
+    .select-language-two{
+    color: white;
+    outline: none;
+    padding: 8px 10px;
+    background-color: rgba(22, 22, 22, 0.7);
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    width:14%;
+    @include mobile{
+        width:40%;
+    }
+    
+    }
+
+
+
+     
+
+}

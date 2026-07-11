@@ -1,0 +1,60 @@
+@use "../../styles/mixin.scss" as *;
+.email-input{
+    background: rgba(0,0,0,0.3);
+
+    border: none;
+    width: 45%;
+    padding: 12px 5px;
+    color: var(--primary-text);
+    border:1px solid var(--secondary-text);
+    padding: 18px 8px;
+    &::placeholder{
+        color:var(--secondary-text);
+        opacity: 1;
+        font-weight: 600;
+    }
+    @include tablet{
+        width:100%;
+    }
+}
+.Get-Started{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--button-background);
+    border-style: none;
+    border-radius:4px;
+    color:var(--primary-text);
+    padding: 16px 21px;
+    font-weight:600;
+    width:35%;
+    font-size: 20px;
+    @include mobile{
+            width: 59%;
+            padding:9px 
+    }
+    @include tablet{
+        width:61%;
+        padding:15px 21px;
+    }
+}
+
+.create-account{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    p{
+        font-size:16px;
+        color:var(--primary-text);
+        text-align:center;
+    }
+}
+#form-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:14px;
+    @include mobile{
+        flex-direction: column;
+    }
+}

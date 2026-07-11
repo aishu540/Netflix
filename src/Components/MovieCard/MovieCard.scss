@@ -1,0 +1,63 @@
+@use "../../styles/mixin.scss" as *;
+.movie-card{
+    width:200px;
+   
+    height: 260px;
+  flex-shrink: 0;
+    position: relative;
+
+ @include laptop{
+    height: 220px;
+    width:160px;
+} 
+@include tablet{
+    height: 186px;
+    width:140px;
+   
+  
+}
+.image-wrapper{
+  width: 100%;
+   height:100% ;
+   overflow: hidden;  
+      border-radius: 10px;
+      
+     
+}
+
+img{
+    width: 100%;
+    height:100% ;
+    object-fit: cover;
+    
+ 
+  
+      
+
+}
+.rank{
+    position:absolute;
+    font-size: 118px;
+    color:black;
+    left:-20px;
+    bottom:-10px;
+    z-index: 1;
+    font-weight: 800;
+    -webkit-text-stroke: 2px white;
+
+     @include laptop{
+        left:-15px;
+        font-size: 99px;
+    
+    }
+    @include tablet{
+        left:-12px;
+        font-size: 80px;
+    }
+   
+   
+} 
+
+}
+
+

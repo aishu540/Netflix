@@ -1,0 +1,16 @@
+import React from "react";
+import "./MovieCard.scss";
+const MovieCard = ({ src, rank, alt, ...props }) => {
+  return (
+    <div className="movie-card">
+       <span className="rank">{rank}</span>
+      <div className="image-wrapper">
+        
+        <img src={src} {...props} alt={alt} />
+        </div>
+   
+    </div>
+  );
+};
+
+export default MovieCard;

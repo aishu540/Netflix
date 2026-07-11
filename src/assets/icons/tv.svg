@@ -1,0 +1,35 @@
+<svg width="120" height="90" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C84DFF"></stop>
+      <stop offset="50%" stop-color="#7A3CFF"></stop>
+      <stop offset="100%" stop-color="#FF2D75" stop-opacity="0"></stop>
+    </radialGradient>
+
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3CAC"></stop>
+      <stop offset="100%" stop-color="#784BA0"></stop>
+    </linearGradient>
+
+    <linearGradient id="stand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3CAC"></stop>
+      <stop offset="100%" stop-color="#FF7B54"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- TV Screen -->
+  <rect x="20" y="15" width="70" height="45" rx="2" stroke="url(#border)" stroke-width="2"></rect>
+
+  <!-- Glow -->
+  <ellipse cx="55" cy="38" rx="24" ry="18" fill="url(#glow)" transform="rotate(-20 55 38)"></ellipse>
+
+  <!-- Neck -->
+  <rect x="52" y="60" width="6" height="6" rx="2" fill="url(#stand)"></rect>
+
+  <!-- Base -->
+  <path d="M35 72C45 68 65 68 75 72" stroke="url(#stand)" stroke-width="4" stroke-linecap="round"></path>
+
+  <path d="M33 75C48 72 62 72 77 75" stroke="url(#stand)" stroke-width="3" stroke-linecap="round"></path>
+
+</svg>

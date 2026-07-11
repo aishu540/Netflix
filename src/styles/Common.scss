@@ -1,0 +1,19 @@
+@use "./mixin.scss" as *;
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+.page-container{
+    background-color: var(--page-background);
+       padding:  45px 140px;
+           @include laptop{
+        padding: 45px 80px;
+      
+    }
+       @include tablet{
+        padding: 16px 24px;
+      
+    }
+}

@@ -1,0 +1,31 @@
+@use "../../styles/mixin.scss" as *;
+.faq-container{
+    display: flex;
+    flex-direction: column;
+    gap:1px;
+    .questions{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+   
+    .faqs{
+    padding:24px;
+    background-color: rgb(45, 45, 45);
+    color:white;
+    font-size: 24px;
+    @include tablet{
+        font-size: 18px;
+        padding: 20px;
+    }
+    .open{
+    font-size: 40px;
+    fill:white;
+    @include tablet{
+        font-size: 32px;
+    }
+}
+}
+
+}
+

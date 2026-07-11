@@ -1,0 +1,25 @@
+@use "../../styles/mixin.scss" as *;
+.faq-card-container{
+ 
+  
+   
+  
+    h1{
+        margin-bottom: 3%;
+    }
+    .faq-cards{
+        display: flex;
+    flex-direction: column;
+    gap:5px;
+    margin-bottom: 8%;
+    }
+
+    #form-container-two{
+    display: flex;
+ justify-content: center;
+    gap:14px;
+    @include mobile{
+        flex-direction: column;
+    }
+}
+}
