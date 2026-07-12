@@ -5,7 +5,7 @@ const MovieCard = ({ src, rank, alt, ...props }) => {
     <div className="movie-card">
        <span className="rank">{rank}</span>
       <div className="image-wrapper">
-        
+        {/* My First Commit */}
         <img src={src} {...props} alt={alt} />
         </div>
    
