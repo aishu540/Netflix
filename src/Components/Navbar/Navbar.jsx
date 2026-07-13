@@ -10,6 +10,8 @@ const Navbar = () => {
     
 
     <div className="navbar-netflix">
+
+      {/* My First Change In Navbar */}
       <img src="src/assets/icons/Netflix.svg" className="netflix-icon"  alt="netflix icon"/>
       <div className="navbar-sub">
         <SelectComponent/>
