@@ -2,7 +2,8 @@
 .netflix-icon{
     width:14%;
     @include mobile{
-        width:33%;
+        // My fist change in Navbar styles
+        width:33%; 
     }
 }
 .sign-in{
