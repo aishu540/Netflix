@@ -6,6 +6,7 @@ import MovieCard from "../MovieCard/MovieCard";
 const HeroSection = () => {
   return (
     <div className="hero-section-container">
+      {/* My first change in hero section */}
       <div className="hero-section">
         <h1>Unlimited movies, shows, and more</h1>
         <p className="sub-content" id="price">
