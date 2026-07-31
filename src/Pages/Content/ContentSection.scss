@@ -3,13 +3,19 @@
 
     width:100%;
     position: relative;
-       .movie-wrapper{
+    .page-container{
+        display: flex;
+        flex-direction: column;
+        gap:32px;
+    }
+     
+    .movie-wrapper{
         position: relative;
         .movie-container{
            
             display: flex;
             gap:53px;
-            margin-top:5%;
+            // margin-top:5%;
             
             overflow-x: auto;
             scroll-behavior: smooth;

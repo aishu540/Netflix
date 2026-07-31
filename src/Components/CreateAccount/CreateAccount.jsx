@@ -21,7 +21,7 @@ const CreateAccount = ({
           placeholder="Email Address"
           className="email-input"
         />
-        <Buttons className="Get-Started">
+        <Buttons className="get-Started">
           Get Started
           <span className="material-symbols-outlined">chevron_right</span>
         </Buttons>

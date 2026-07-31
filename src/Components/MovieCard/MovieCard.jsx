@@ -8,6 +8,7 @@ const MovieCard = ({ src, rank, alt, ...props }) => {
         {/* My First Commit */}
         <img src={src} {...props} alt={alt} />
         {/* My Comment */}
+        
         </div>
    
     </div>
